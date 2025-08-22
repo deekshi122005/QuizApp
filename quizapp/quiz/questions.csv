@@ -1,0 +1,93 @@
+Question,OptionA,OptionB,OptionC,OptionD,Answer
+2+2=?,3,4,5,6,B
+Java founder?,Babbage,Gosling,Ritchie,Torvalds,B
+OS not by Microsoft?,Windows,DOS,Linux,XP,C
+HTML stands for?,HyperText Markup Language,HighText Markup Language,HypoText Markup Language,Hyperloop Text Language,A
+CSS stands for?,Cascading Style Sheets,Computer Style Sheets,Creative Style Sheets,Colorful Style Sheets,A
+Capital of India?,Delhi,Mumbai,Kolkata,Chennai,A
+Largest planet?,Earth,Mars,Jupiter,Saturn,C
+Smallest prime number?,1,2,3,5,B
+Speed of light?,3x10^8 m/s,3x10^6 m/s,3x10^5 m/s,3x10^7 m/s,A
+Python creator?,Guido van Rossum,James Gosling,Dennis Ritchie,Bjarne Stroustrup,A
+Java is?,Compiled,Interpreted,Both A and B,Neither,C
+OS kernel type?,Monolithic,Microkernel,Hybrid,All,A
+Fastest land animal?,Cheetah,Lion,Tiger,Leopard,A
+Currency of USA?,Dollar,Pound,Euro,Yen,A
+First computer?,ENIAC,UNIVAC,ABC,Colossus,A
+Lightest element?,Hydrogen,Helium,Lithium,Beryllium,A
+Number of continents?,5,6,7,8,C
+Boiling point of water?,90°C,100°C,110°C,120°C,B
+Square root of 81?,7,8,9,10,C
+Binary of 10?,1010,1001,1110,1100,A
+HTTP stands for?,HyperText Transfer Protocol,HighText Transfer Protocol,HypoText Transfer Protocol,Hyperloop Transfer Protocol,A
+Full form of CPU?,Central Processing Unit,Computer Processing Unit,Central Performance Unit,Control Processing Unit,A
+OS by Apple?,Windows,Linux,MacOS,Android,C
+First programming language?,Fortran,Cobol,BASIC,Pascal,A
+Biggest ocean?,Atlantic,Indian,Pacific,Arctic,C
+Smallest ocean?,Arctic,Atlantic,Indian,Pacific,A
+Deepest point?,Mariana Trench,Puerto Rico Trench,Tonga Trench,Kermadec Trench,A
+Father of Computers?,Charles Babbage,Alan Turing,John von Neumann,Steve Jobs,A
+AI stands for?,Artificial Intelligence,Automated Intelligence,Automatic Integration,Applied Information,A
+ML stands for?,Machine Learning,Manual Learning,Modern Logic,Meta Language,A
+First satellite?,Sputnik 1,Hubble,Explorer 1,Vanguard 1,A
+Year of independence India?,1947,1945,1950,1946,A
+Speed of sound?,343 m/s,340 m/s,300 m/s,330 m/s,A
+Smallest planet?,Mercury,Mars,Venus,Pluto,A
+Largest planet in solar system?,Earth,Saturn,Jupiter,Neptune,C
+Nobel Prize started?,1901,1910,1920,1895,A
+Primary color?,Red,Green,Yellow,Black,A
+Secondary color?,Orange,Green,Purple,All of these,D
+Binary digits?,0 and 1,0,1 and 2,1 and 2,A
+OS by Microsoft?,Windows,Linux,MacOS,Android,A
+Founder of Linux?,Linus Torvalds,Richard Stallman,Steve Jobs,Bill Gates,A
+IC full form?,Integrated Circuit,Internal Circuit,Intelligent Chip,Integrated Chip,A
+Father of AI?,John McCarthy,Alan Turing,Elon Musk,Steve Jobs,A
+First web browser?,Mosaic,Netscape,Chrome,Firefox,A
+Python file extension?,.py,.java,.txt,.html,A
+Java file extension?,.java,.py,.c,.cpp,A
+C file extension?,.c,.cpp,.java,.py,A
+CSS file extension?,.css,.html,.js,.java,A
+HTML file extension?,.html,.htm,.css,.js,A
+Light travels fastest in?,Vacuum,Water,Air,Glass,A
+Sound travels fastest in?,Solid,Water,Air,Vacuum,A
+Largest mammal?,Blue Whale,Elephant,Whale Shark,Giraffe,A
+Tallest mountain?,Everest,K2,Kangchenjunga,Lhotse,A
+Longest river?,Nile,Amazon,Yangtze,Mississippi,A
+Atomic number of Hydrogen?,1,2,3,4,A
+Atomic number of Helium?,2,1,3,4,A
+Founder of C language?,Dennis Ritchie,Bjarne Stroustrup,James Gosling,Guido van Rossum,A
+Founder of Java?,James Gosling,Dennis Ritchie,Guido van Rossum,Bjarne Stroustrup,A
+Founder of Python?,Guido van Rossum,James Gosling,Dennis Ritchie,Bjarne Stroustrup,A
+Founder of C++?,Bjarne Stroustrup,Dennis Ritchie,James Gosling,Guido van Rossum,A
+Fastest bird?,Peregrine Falcon,Eagle,Parrot,Sparrow,A
+Largest desert?,Sahara,Gobi,Arabian,Kalahari,A
+First man on moon?,Neil Armstrong,Buzz Aldrin,Yuri Gagarin,Michael Collins,A
+Smallest continent?,Australia,Europe,Antarctica,South America,A
+Largest continent?,Asia,Africa,Europe,North America,A
+No. of planets?,8,9,7,6,A
+No. of moons of Earth?,1,0,2,3,A
+No. of moons of Jupiter?,79,63,45,12,A
+No. of moons of Mars?,2,1,3,4,A
+Fastest sea animal?,Sailfish,Dolphin,Shark,Tuna,A
+First computer programmer?,Ada Lovelace,Charles Babbage,Alan Turing,John von Neumann,A
+Programming paradigm of Java?,OOP,Procedural,Functional,Logic,A
+Programming paradigm of C?,Procedural,OOP,Functional,Logic,A
+Programming paradigm of Python?,OOP,Procedural,Functional,Logic,A
+Programming paradigm of C++?,OOP,Procedural,Functional,Logic,A
+Full form of RAM?,Random Access Memory,Read Access Memory,Rapid Access Memory,Random Allocation Memory,A
+Full form of ROM?,Read Only Memory,Random Only Memory,Run Only Memory,Read Operations Memory,A
+First video game?,Pong,Tetris,Pacman,Mario,A
+Largest volcano?,Mauna Loa,Mount Fuji,Etna,Kilimanjaro,A
+First smartphone?,IBM Simon,Nokia 1100,Motorola DynaTAC,Blackberry A,B,C,D
+Internet full form?,Interconnected Network,Internal Network,Integrated Network,International Network,A
+IP full form?,Internet Protocol,Internal Protocol,Integrated Protocol,Intelligent Protocol,A
+HTTP port?,80,21,443,25,A
+HTTPS port?,443,80,21,22,A
+SSH port?,22,80,21,23,A
+FTP port?,21,20,22,23,A
+SMTP port?,25,21,80,22,A
+POP3 port?,110,21,25,23,A
+IMAP port?,143,110,25,21,A
+Bluetooth version?,5.0,4.2,4.0,3.0,A
+WiFi standard?,802.11ac,802.11n,802.11g,802.11b,A
+USB version?,3.0,2.0,1.1,1.0,A
